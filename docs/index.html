@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Русификатор SAND: Raiders of Sophie для Steam — установка и удаление</title>
+<meta name="description" content="Как включить русский язык в SAND: Raiders of Sophie на Windows. Установщик 161 КБ сам находит игру в Steam. Совместимость с версией 0.9.20-ea, установка и возврат оригинала.">
+<meta name="author" content="eliora90">
+<meta name="theme-color" content="#103d3b">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Русификатор SAND: Raiders of Sophie для Steam">
+<meta property="og:description" content="Русский текст на борту трамплера, в обучении и дневниках. Как установить перевод и вернуть оригинал.">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#123b39;--paper:#fbf6e9;--orange:#9a3719;--edge:#cdc6b4;--muted:#415755}
+html{scroll-padding-top:22px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.56 "Segoe UI",Arial,sans-serif}
+main,header,footer{max-width:1280px;padding-inline:clamp(20px,5vw,68px);margin:auto}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover,summary:hover{color:var(--orange)}
+a:focus-visible,summary:focus-visible{outline:3px solid #d87b28;outline-offset:5px}
+header,footer,nav,.brand,.links{display:flex;align-items:center;justify-content:space-between;gap:22px}
+header{height:80px;font-size:15px;font-weight:600}
+.brand{font-size:18px;gap:11px;text-decoration:none}
+.brand svg{height:35px;width:35px;color:var(--orange)}
+nav{gap:clamp(16px,3vw,42px)}
+nav a{text-decoration:none}
+.hero{border-block:1px solid var(--edge);display:grid;grid-template-columns:0.92fr 1.25fr;align-items:center;gap:4%;padding:48px 0}
+.hero img{width:100%;height:auto;display:block;box-shadow:0 6px 14px #2c2e241a}
+.kicker,dt{font-weight:700;letter-spacing:.105em;text-transform:uppercase;font-size:12px;color:var(--orange)}
+h1,h2,.facts dd{font-family:Georgia,"Times New Roman",serif;font-weight:normal}
+h1{font-size:clamp(34px,3.55vw,49px);letter-spacing:-.043em;line-height:1.07;margin:17px 0 20px}
+h1 span{display:block}
+h2{font-size:clamp(29px,3vw,39px);line-height:1.14;letter-spacing:-.028em;margin:0 0 20px}
+p{margin:0 0 15px}
+.hero p{max-width:46ch;font-size:18px;line-height:1.45}
+.links{justify-content:flex-start;flex-wrap:wrap;gap:13px 22px;margin-top:24px}
+.cta{display:inline-flex;align-items:center;gap:17px;font-size:16px;font-weight:600;line-height:1.4;padding:12px 20px 14px;background:var(--ink);color:white;text-decoration:none;border-radius:4px}
+.cta:hover{background:#215654;color:white}
+.note{font-size:14px;color:var(--muted);max-width:180px;line-height:1.4}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);margin:0;padding:27px 0 33px;border-bottom:1px solid var(--edge)}
+.facts div+div{padding-left:clamp(16px,4vw,48px);border-left:1px solid var(--edge)}
+.facts dd{margin:5px 0 0;font-size:clamp(25px,2.4vw,34px);line-height:1.16;font-variant-numeric:lining-nums}
+.split{display:grid;grid-template-columns:1.32fr 1fr;gap:7%;padding:48px 0;border-bottom:1px solid var(--edge)}
+.split>div{min-width:0}
+.path{font-weight:600}
+ol{list-style:none;padding:0;counter-reset:step;margin:0}
+li{counter-increment:step;position:relative;padding-left:44px;margin:0 0 20px}
+li:before{content:counter(step,decimal-leading-zero);position:absolute;left:0;top:-2px;color:var(--orange);font:italic 23px/1.3 Georgia,serif}
+li:last-child{margin-bottom:0}
+code{font:0.93em Consolas,monospace;overflow-wrap:anywhere}
+aside{background:#f1e7d3;padding:26px 30px 19px;align-self:start;border-top:3px solid #b54d28}
+aside h2{font-size:29px}
+aside p{font-size:16px}
+aside a,.answer a,footer a{color:var(--orange)}
+.lore{padding-right:7%}
+.lore p{color:var(--muted)}
+.lore i{color:var(--ink)}
+.answer details{border-top:1px solid var(--edge);padding:14px 0}
+.answer summary{cursor:pointer;display:flex;justify-content:space-between;gap:16px;font-size:17px;font-weight:600;list-style:none}
+.answer summary:after{content:"+";font:24px/1 Georgia,serif;color:var(--orange)}
+.answer summary::-webkit-details-marker{display:none}
+.answer details[open] summary:after{content:"−"}
+.answer p{font-size:16px;color:var(--muted);margin:12px 0 0}
+footer{padding-block:30px 45px;color:var(--muted);font-size:14px;flex-wrap:wrap}
+footer span{max-width:68ch}
+@media(max-width:1020px){.hero{grid-template-columns:1fr 1fr;gap:3%}h1{font-size:4.15vw}.hero p{font-size:16px}.split{gap:5%}.note{max-width:none}}
+@media(max-width:770px){header{height:64px;font-size:14px}nav a:nth-child(2){display:none}.hero,.split{display:flex;flex-direction:column;align-items:stretch;gap:26px;padding:27px 0}.hero img{order:-1}.hero p{font-size:17px}h1{font-size:clamp(31px,8.75vw,48px);margin:12px 0 15px}.facts{grid-template-columns:1fr 1fr;row-gap:23px}.facts div:nth-child(3){padding:0;border:0}.facts div:nth-child(even){padding-left:18px}dt{font-size:11px}.links{margin-top:19px}.split{padding:32px 0}.lore{padding:0}aside{padding:22px 19px 13px}.brand{font-size:16px;gap:6px}.brand svg{height:26px;width:26px}footer{gap:16px}body{font-size:16px}}
+@media(max-width:375px){header,nav{gap:9px}nav{font-size:13px}.brand{font-size:14px}}
+</style>
+</head>
+<body id="top">
+<header>
+<a class="brand" href="#top"><svg aria-hidden="true" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="22" cy="22" r="17"/><path d="M22 0v9m0 26v9M0 22h9m26 0h9M31 9 25 25 13 35l6-16z"/><path d="M31 9 19 19l6 6z" fill="currentColor"/></svg>SAND RU</a>
+<nav aria-label="На странице"><a href="#install">Установка</a><a href="#remove">Удаление</a><a href="#faq">Вопросы</a></nav>
+</header>
+<main>
+<section class="hero">
+<div>
+<div class="kicker">Перевод сообщества · Windows x64</div>
+<h1>Русификатор SAND: <span lang="en">Raiders of Sophie</span></h1>
+<p>Теперь по-русски можно прочитать и&nbsp;подсказки у&nbsp;штурвала, и&nbsp;дневник капитана Бауэра. Установщик сам ищет SAND в&nbsp;Steam. Скачивать игровой архив и заменять файлы вручную не нужно.</p>
+<div class="links"><a class="cta" href="https://github.com/eliora90/sand-ru/releases/download/v0.9.20.2/SAND-RU.exe">Скачать EXE · 161 КБ <span aria-hidden="true">↓</span></a>
+<a class="note" href="https://github.com/eliora90/sand-ru/releases/tag/v0.9.20.2">О выпуске и SHA-256</a></div>
+</div>
+<img src="sand-raiders-of-sophie-ru.png" width="1672" height="941" alt="Шагающий корабль пересекает дюны Софии. Обложка русификатора SAND" fetchpriority="high">
+</section>
+<dl class="facts">
+<div><dt>Версия игры</dt><dd>0.9.20-ea</dd></div>
+<div><dt>Сборка Steam</dt><dd>27424364</dd></div>
+<div><dt>Установщик</dt><dd>≈ 161 КБ</dd></div>
+<div><dt>Место на диске</dt><dd>1,5 ГБ</dd></div>
+</dl>
+<section class="split" id="install">
+<div><h2>Как включить русский язык</h2>
+<ol>
+<li>Закройте SAND и дождитесь завершения загрузок в Steam. Перед установкой можно оставить любой язык.</li>
+<li>Запустите <strong>SAND-RU.exe</strong> и проверьте путь. Если игра не найдена, нажмите «Указать папку» и выберите папку с <code>Sand.exe</code>.</li>
+<li>Нажмите <strong>«Установить перевод»</strong>, подтвердите действие и дождитесь сообщения «Перевод установлен».</li>
+<li>Запустите SAND через Steam. На экране выбора персонажа нажмите на шестерёнку и выберите <span class="path">Settings → General → Language → Русский</span>. Нажмите <strong>E</strong>.</li>
+</ol>
+</div>
+<aside><h2>Перед установкой</h2>
+<p>Это предварительный выпуск 0.9.20.2. Нужен .NET Framework 4.5 или новее. Русский занимает место японского. Озвучка остаётся прежней.</p>
+<p>EXE без цифровой подписи. Он меняет <code>Sand_Data/data.unity3d</code> и сохраняет оригинал. Соглашение игры ограничивает модификации. Совместимость с BattlEye не гарантирована.</p>
+<p>Не отключайте античит. При ошибке 38 верните оригинал и следуйте <a href="https://tinybuild.theymes.com/hc/en/sand/articles/troubleshooting-battl-eye-issues-20">инструкции поддержки SAND</a>.</p>
+</aside>
+</section>
+<section class="split" id="faq">
+<div class="answer">
+<h2>Вопросы игроков</h2>
+<details id="remove" open><summary>Как удалить русификатор?</summary><p>Выберите English и сохраните настройки. Закройте SAND, снова откройте EXE и нажмите «Вернуть оригинал». Пока копия цела, заново скачивать файлы игры не придётся.</p></details>
+<details><summary>Что делать, если копия не найдена?</summary><p>При переходе со старого установщика нажмите «Выбрать копию…» и укажите исходный файл .unity3d из папки backup. Если его нет, <a href="https://help.steampowered.com/ru/faqs/view/0C48-FCBD-DA71-93EB">проверьте целостность файлов в Steam</a>. После проверки заново откройте установщик.</p></details>
+<details><summary>Почему установщик весит всего 161 КБ?</summary><p>Внутри лежат изменения для перевода. Программа берёт остальное из вашей копии SAND. Для оригинала на диске игры нужно 1,5 ГБ.</p></details>
+<details><summary>Что будет после обновления SAND?</summary><p>Установщик сверяет номер сборки Steam и контрольную сумму игрового архива. При несовпадении он остановится до замены. Проверьте, есть ли перевод для вашей сборки <a href="https://github.com/eliora90/sand-ru/releases">в списке выпусков</a>. Сам установщик обновления в интернете не ищет.</p></details>
+<details><summary>Где сообщить об ошибке в переводе?</summary><p><a href="https://github.com/eliora90/sand-ru/issues/new">Напишите об этом на GitHub</a>. Укажите версию игры и расскажите, в какой момент увидели фразу. Если прикладываете снимок экрана, скройте имена других игроков.</p></details>
+</div>
+<div class="lore"><h2>На языке Софии</h2>
+<p>Знали, что морской олень на Софии — рыба? Об этом написано в описании консервов. А <i>Quicksand</i> здесь зовут зыбуном. С ним придётся сражаться.</p>
+<p>В словаре 4 542 записи. Среди них меню, обучение, подсказки у штурвала, описания предметов и отсеков, письма и дневники. В это число входят и повторяющиеся фрагменты обучения.</p>
+<p>При работе над переводом мы сверяли английские и украинские тексты. К примеру, порт Меересауге одинаково называется на бортовой карте и в дневнике капитана Бауэра.</p>
+</div>
+</section>
+</main>
+<footer><span>Неофициальный перевод · eliora90<br>За основу взят <a href="https://github.com/Crazed981/SAND-Raiders-of-Sophie-ru-locale">словарь плейтеста Crazed981</a>. Текст, код и иллюстрация подготовлены с помощью ИИ.</span><a href="#top">Наверх ↑</a></footer>
+</body>
+</html>
