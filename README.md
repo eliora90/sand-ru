@@ -1,6 +1,6 @@
 # Русификатор SAND: Raiders of Sophie для Steam
 
-**[Скачать SAND-RU.exe · 161 КБ](https://github.com/eliora90/sand-ru/releases/download/v0.9.20.2/SAND-RU.exe)** · [Описание выпуска и SHA-256](https://github.com/eliora90/sand-ru/releases/tag/v0.9.20.2) · [Все версии](https://github.com/eliora90/sand-ru/releases)
+**[Скачать SAND-RU.exe · 161 КБ](https://github.com/eliora90/sand-ru/releases/download/v0.9.20.2/SAND-RU.exe)** · [Установка и вопросы](https://eliora90.github.io/sand-ru/) · [Описание выпуска и SHA-256](https://github.com/eliora90/sand-ru/releases/tag/v0.9.20.2) · [Все версии](https://github.com/eliora90/sand-ru/releases)
 
 **Для SAND 0.9.20-ea · сборка Steam 27424364 · Windows x64.** Это предварительный выпуск. Вычитка в игре продолжается.
 
