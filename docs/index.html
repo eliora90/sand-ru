@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Русификатор SAND: Raiders of Sophie для Steam — установка и удаление</title>
-<meta name="description" content="Как включить русский язык в SAND: Raiders of Sophie на Windows. Установщик 161 КБ сам находит игру в Steam. Совместимость с версией 0.9.20-ea, установка и возврат оригинала.">
+<meta name="description" content="Как включить русский язык в SAND: Raiders of Sophie на Windows. Установщик 170 КБ сам находит игру в Steam. Совместимость с версией 0.9.20-ea, установка и возврат оригинала.">
 <meta name="author" content="eliora90">
 <meta name="theme-color" content="#103d3b">
 <link rel="canonical" href="https://eliora90.github.io/sand-ru/">
@@ -42,6 +42,8 @@ h1 span{display:block}
 h2{font-size:clamp(29px,3vw,39px);line-height:1.14;letter-spacing:-.028em;margin:0 0 20px}
 p{margin:0 0 15px}
 .hero p{max-width:46ch;font-size:18px;line-height:1.45}
+.hero .caution{font-size:15px;color:var(--muted);max-width:52ch;margin:15px 0 0}
+.caution a{color:var(--orange)}
 .links{justify-content:flex-start;flex-wrap:wrap;gap:13px 22px;margin-top:24px}
 .cta{display:inline-flex;align-items:center;gap:17px;font-size:16px;font-weight:600;line-height:1.4;padding:12px 20px 14px;background:var(--ink);color:white;text-decoration:none;border-radius:4px}
 .cta:hover{background:#215654;color:white}
@@ -85,18 +87,19 @@ footer span{max-width:68ch}
 <main>
 <section class="hero">
 <div>
-<div class="kicker">Перевод сообщества · Windows x64</div>
+<div class="kicker">Фанатский проект · Windows x64</div>
 <h1>Русификатор SAND: <span lang="en">Raiders of Sophie</span></h1>
 <p>Теперь по-русски можно прочитать и&nbsp;подсказки у&nbsp;штурвала, и&nbsp;дневник капитана Бауэра. Установщик сам ищет SAND в&nbsp;Steam. Скачивать игровой архив и заменять файлы вручную не нужно.</p>
-<div class="links"><a class="cta" href="https://github.com/eliora90/sand-ru/releases/download/v0.9.20.2/SAND-RU.exe">Скачать EXE · 161 КБ <span aria-hidden="true">↓</span></a>
-<a class="note" href="https://github.com/eliora90/sand-ru/releases/tag/v0.9.20.2">О выпуске и SHA-256</a></div>
+<div class="links"><a class="cta" href="https://github.com/eliora90/sand-ru/releases/download/v0.9.20.3/SAND-RU.exe">Скачать EXE · 170 КБ <span aria-hidden="true">↓</span></a>
+<a class="note" href="https://github.com/eliora90/sand-ru/releases/tag/v0.9.20.3">О выпуске и SHA-256</a></div>
+<p class="caution">Перевод меняет файл игры. Вы устанавливаете его на свой риск. <a href="#risks">Что важно знать о BattlEye</a></p>
 </div>
 <img src="sand-raiders-of-sophie-ru.png" width="1672" height="941" alt="Шагающий корабль пересекает дюны Софии. Обложка русификатора SAND" fetchpriority="high">
 </section>
 <dl class="facts">
 <div><dt>Версия игры</dt><dd>0.9.20-ea</dd></div>
 <div><dt>Сборка Steam</dt><dd>27424364</dd></div>
-<div><dt>Установщик</dt><dd>≈ 161 КБ</dd></div>
+<div><dt>Установщик</dt><dd>≈ 170 КБ</dd></div>
 <div><dt>Место на диске</dt><dd>1,5 ГБ</dd></div>
 </dl>
 <section class="split" id="install">
@@ -108,9 +111,10 @@ footer span{max-width:68ch}
 <li>Запустите SAND через Steam. На экране выбора персонажа нажмите на шестерёнку и выберите <span class="path">Settings → General → Language → Русский</span>. Нажмите <strong>E</strong>.</li>
 </ol>
 </div>
-<aside><h2>Перед установкой</h2>
-<p>Это предварительный выпуск 0.9.20.2. Нужен .NET Framework 4.5 или новее. Русский занимает место японского. Озвучка остаётся прежней.</p>
-<p>EXE без цифровой подписи. Он меняет <code>Sand_Data/data.unity3d</code> и сохраняет оригинал. Соглашение игры ограничивает модификации. Совместимость с BattlEye не гарантирована.</p>
+<aside id="risks"><h2>Перед установкой</h2>
+<p>Это предварительный выпуск 0.9.20.3. Нужен .NET Framework 4.5 или новее. Русский занимает место японского. Озвучка остаётся прежней.</p>
+<p>Это неофициальный фанатский проект. Установщик без цифровой подписи меняет <code>Sand_Data/data.unity3d</code> и сохраняет оригинал.</p>
+<p>Соглашение SAND ограничивает модификации. BattlEye может обнаружить изменение и выдать ошибку 38. Гарантировать отсутствие ограничений для аккаунта нельзя. Решение об установке и связанные с ним риски вы берёте на себя.</p>
 <p>Не отключайте античит. При ошибке 38 верните оригинал и следуйте <a href="https://tinybuild.theymes.com/hc/en/sand/articles/troubleshooting-battl-eye-issues-20">инструкции поддержки SAND</a>.</p>
 </aside>
 </section>
@@ -119,8 +123,9 @@ footer span{max-width:68ch}
 <h2>Вопросы игроков</h2>
 <details id="remove" open><summary>Как удалить русификатор?</summary><p>Выберите English и сохраните настройки. Закройте SAND, снова откройте EXE и нажмите «Вернуть оригинал». Пока копия цела, заново скачивать файлы игры не придётся.</p></details>
 <details><summary>Что делать, если копия не найдена?</summary><p>При переходе со старого установщика нажмите «Выбрать копию…» и укажите исходный файл .unity3d из папки backup. Если его нет, <a href="https://help.steampowered.com/ru/faqs/view/0C48-FCBD-DA71-93EB">проверьте целостность файлов в Steam</a>. После проверки заново откройте установщик.</p></details>
-<details><summary>Почему установщик весит всего 161 КБ?</summary><p>Внутри лежат изменения для перевода. Программа берёт остальное из вашей копии SAND. Для оригинала на диске игры нужно 1,5 ГБ.</p></details>
-<details><summary>Что будет после обновления SAND?</summary><p>Установщик сверяет номер сборки Steam и контрольную сумму игрового архива. При несовпадении он остановится до замены. Проверьте, есть ли перевод для вашей сборки <a href="https://github.com/eliora90/sand-ru/releases">в списке выпусков</a>. Сам установщик обновления в интернете не ищет.</p></details>
+<details><summary>Почему установщик весит всего 170 КБ?</summary><p>Внутри лежат изменения для перевода. Программа берёт остальное из вашей копии SAND. Для оригинала на диске игры нужно 1,5 ГБ.</p></details>
+<details><summary>Как узнать о новой версии перевода?</summary><p>С версии 0.9.20.3 установщик при запуске проверяет выпуски на GitHub, включая предварительные. Если есть обновление, нажмите «Скачать обновление». В браузере откроется страница выпуска. Сверьте сборку Steam и скачайте EXE. Загрузку и запуск подтверждаете вы.</p><p>Путь к игре, файлы и данные аккаунта Steam установщик не отправляет. Без интернета можно установить перевод или вернуть оригинал. Чтобы снова проверить обновления, откройте EXE заново.</p><p>Если у вас 0.9.20.2, скачайте новый EXE один раз вручную. Переустанавливать перевод не нужно.</p></details>
+<details><summary>Что будет после обновления SAND?</summary><p>Установщик сверяет номер сборки Steam и контрольную сумму игрового архива. При несовпадении он остановится до замены. Проверьте, есть ли перевод для вашей сборки <a href="https://github.com/eliora90/sand-ru/releases">в списке выпусков</a>.</p></details>
 <details><summary>Где сообщить об ошибке в переводе?</summary><p><a href="https://github.com/eliora90/sand-ru/issues/new">Напишите об этом на GitHub</a>. Укажите версию игры и расскажите, в какой момент увидели фразу. Если прикладываете снимок экрана, скройте имена других игроков.</p></details>
 </div>
 <div class="lore"><h2>На языке Софии</h2>
